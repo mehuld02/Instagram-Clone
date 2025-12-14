@@ -46,75 +46,75 @@ Cloudinary for image uploads
 
 JWT authentication
 
-# Folder Structure  
-Backend/
-├── controllers/
-│   ├── message.controller.js
-│   ├── post.controller.js
-│   └── user.controller.js
-├── middlewares/
-│   ├── isAuthenticated.js
-│   └── multer.js
-├── models/
-│   ├── comment.model.js
-│   ├── conversation.model.js
-│   ├── message.model.js
-│   ├── post.model.js
-│   └── user.model.js
-├── routes/
-│   ├── message.route.js
-│   ├── post.route.js
-│   └── user.route.js
-├── socket/
-│   └── socket.js
-├── utils/
-│   ├── cloudinary.js
-│   ├── datauri.js
-│   └── db.js
-├── .env
-├── package.json
-└── server.js
+# Folder Structure   
+Backend/    
+├── controllers/  
+│   ├── message.controller.js  
+│   ├── post.controller.js  
+│   └── user.controller.js  
+├── middlewares/    
+│   ├── isAuthenticated.js  
+│   └── multer.js  
+├── models/  
+│   ├── comment.model.js  
+│   ├── conversation.model.js  
+│   ├── message.model.js  
+│   ├── post.model.js  
+│   └── user.model.js  
+├── routes/  
+│   ├── message.route.js  
+│   ├── post.route.js  
+│   └── user.route.js  
+├── socket/  
+│   └── socket.js   
+├── utils/  
+│   ├── cloudinary.js  
+│   ├── datauri.js  
+│   └── db.js  
+├── .env  
+├── package.json  
+└── server.js  
   
-  Frontend/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── ui/
-│   │   ├── Feed.jsx
-│   │   ├── Home.jsx
-│   │   ├── LeftSidebar.jsx
-│   │   ├── RightSidebar.jsx
-│   │   ├── SuggestedUsers.jsx
-│   │   ├── Posts.jsx
-│   │   ├── Post.jsx
-│   │   ├── Comment.jsx
-│   │   └── CreatePost.jsx
-│   ├── hooks/
-│   │   ├── useGetAllPost.jsx
-│   │   ├── useGetSuggestedUsers.jsx
-│   │   └── useGetUserProfile.jsx
-│   ├── redux/
-│   │   ├── authSlice.js
-│   │   ├── postSlice.js
-│   │   ├── socketSlice.js
-│   │   ├── chatSlice.js
-│   │   ├── rtnSlice.js
-│   │   └── store.js
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-└── package.json
+  Frontend/  
+├── public/  
+├── src/  
+│   ├── assets/  
+│   ├── components/  
+│   │   ├── ui/  
+│   │   ├── Feed.jsx  
+│   │   ├── Home.jsx  
+│   │   ├── LeftSidebar.jsx  
+│   │   ├── RightSidebar.jsx  
+│   │   ├── SuggestedUsers.jsx    
+│   │   ├── Posts.jsx  
+│   │   ├── Post.jsx  
+│   │   ├── Comment.jsx  
+│   │   └── CreatePost.jsx  
+│   ├── hooks/  
+│   │   ├── useGetAllPost.jsx  
+│   │   ├── useGetSuggestedUsers.jsx  
+│   │   └── useGetUserProfile.jsx  
+│   ├── redux/  
+│   │   ├── authSlice.js  
+│   │   ├── postSlice.js  
+│   │   ├── socketSlice.js  
+│   │   ├── chatSlice.js  
+│   │   ├── rtnSlice.js   
+│   │   └── store.js  
+│   ├── App.jsx  
+│   ├── main.jsx  
+│   └── index.css   
+└── package.json  
 
 # Installation
 
-## Backend:  
-cd Backend
-npm install
-npm run dev
+## Backend:    
+cd Backend  
+npm install  
+npm run dev  
 
-## Frontend:
-cd Frontend
-npm install
+## Frontend:  
+cd Frontend  
+npm install  
 npm run dev
 
